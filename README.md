@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="images/credit_fraud_mlops_banner.png" alt="Credit Card Fraud Detection & Imbalanced MLOps Banner" width="100%" />
+</div>
+
 # 🛡️ Credit Card Fraud Detection & Imbalanced MLOps Platform
 
 <p align="left">
