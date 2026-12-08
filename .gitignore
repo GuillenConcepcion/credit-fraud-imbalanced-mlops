@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+data/raw/*.csv
+data/processed/*.parquet
+models/*.joblib
+models/*.pkl
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+[project]
+name = "credit_fraud_imbalanced_mlops"
+version = "0.1.0"
+description = "Credit Card Fraud Detection & Imbalanced Learning Masterclass (Janio Bachmann Port)"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Guillen Concepcion", email = "guillenconcepcion@gmail.com" }
+]
+dependencies = [
+    "scikit-learn>=1.4.0",
+    "xgboost>=2.0.0",
+    "lightgbm>=4.3.0",
+    "imbalanced-learn>=0.12.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "scipy>=1.12.0",
+    "plotly>=5.19.0",
+    "streamlit>=1.32.0",
+    "loguru>=0.7.2",
+    "rich>=13.7.0",
+    "pydantic>=2.6.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.1.0"
+]
